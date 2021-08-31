@@ -11,7 +11,7 @@ Supercap, buzzer, 2KV capacitors, 7805 and 1N4148W<br>
 <img src="https://github.com/openhp/Display/blob/main/docs/m_d_assembly_var1.jpg" width="800"><br><br>
 Buttons and connectors<br>
 <img src="https://github.com/openhp/Display/blob/main/docs/m_d_assembly_buttons-connectors.jpg" width="800"><br><br>
-Arduino
+Arduino<br>
 <img src="https://github.com/openhp/Display/blob/main/docs/m_d_assembly_arduino.jpg" width="800"><br><br>
 1602<br>
 <img src="https://github.com/openhp/Display/blob/main/docs/m_d_assembly_1602_1.jpg" width="800"><br><br>
